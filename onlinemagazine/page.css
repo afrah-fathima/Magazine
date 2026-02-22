@@ -1,0 +1,62 @@
+body{
+    background: #f3f3f3;
+    font-family: 'Open Sans', sans-serif;
+  }
+  h1, h2{
+    font-family: 'Lilita One', cursive;
+  }
+  header{
+    position: relative;
+  }
+  header img{
+    width: 100%;
+  }
+  header h1{
+    position: absolute;
+    bottom: 1%;
+    left: 1%;
+    color: rgba(255,20,150,.7);
+    width: 100%;
+  }
+  header h2{
+    position: absolute;
+    top: 2%;
+    left: 3%;
+    color: rgba(255,255,255,.2);
+    font-size: 4em;
+    display: inline-block;
+    background: rgba(255,255,255,.1);
+    border-radius:17px;
+    padding: 0 .1em 0 .1em;
+    transition: all .5s;
+  }
+  header h2:hover{
+    color: rgba(255,255,255,.4);
+    background: rgba(255,255,255,.2);
+    transition: all .5s;
+    cursor: pointer;
+  }
+  .attr{
+    color: #777;
+    font-size: .8em;
+    text-decoration: none;
+    float: right;
+    margin: 0 1em 0 0;
+  }
+  article{
+    margin: 2em 16vw;
+    color: #222;
+    max-width: 900px;
+  }
+  article h1{
+    margin: 0 0 .5em 0;
+    font-size: 2.2em;
+  }
+  article h2{
+    margin: 1.5em 0 0 0;
+    font-size: 1.8em;
+  }
+  article p{
+    margin: 1em 0;
+    line-height: 1.8em;
+  }
